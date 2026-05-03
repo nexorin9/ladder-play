@@ -1,0 +1,25 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "noEmit": false,
+    "rootDir": "./src"
+  },
+  "include": [
+    "src/api/**/*.ts",
+    "src/engine/**/*.ts",
+    "src/cases/**/*.ts",
+    "src/cli/**/*.ts",
+    "src/llm/**/*.ts",
+    "src/shared/**/*.ts",
+    "src/api/**/*.tsx",
+    "src/engine/**/*.tsx"
+  ],
+  "exclude": [
+    "src/frontend/**",
+    "node_modules",
+    "dist",
+    "**/*.test.ts",
+    "**/*.spec.ts"
+  ]
+}
